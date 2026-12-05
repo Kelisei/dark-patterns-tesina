@@ -18,3 +18,27 @@ pip-selfcheck.json
 .cache
 .dotnet
 .bash_history
+
+# Build y artefactos
+target/
+build/
+dist/
+out/
+obj/
+bin/
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.class
+*.o
+*.obj
+*.exe
+*.dll
+*.log
+*.tmp
+# IDE y sistema
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
