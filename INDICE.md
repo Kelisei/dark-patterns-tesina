@@ -6,9 +6,14 @@
 
 ## Contenido del repo
 
-- `app/` — aplicación
-- `benchmark_*.py` — benchmarks
-- `Dockerfile` y documentación
+- [Aplicación](app/)
+- [Benchmark de CV](benchmark_cv.py)
+- [Benchmark de latencia](benchmark_latency.py)
+- [Benchmark del modelo](benchmark_model.py)
+- [Investigación](research/)
+- [Tests](tests/)
+- [Documentación](readme.md)
+- [Dockerfile](Dockerfile)
 
 ## Correlativas
 
